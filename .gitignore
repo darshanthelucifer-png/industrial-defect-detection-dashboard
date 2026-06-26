@@ -1,0 +1,33 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# TensorFlow Models
+*.h5
+*.keras
+*.tflite
+
+# Dataset
+backend/data/train/
+backend/data/test/
+
+# Database
+*.db
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
